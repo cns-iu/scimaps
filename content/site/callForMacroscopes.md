@@ -19,7 +19,7 @@ tabs:
       We are looking for works (e.g., images, videos, websites, interactive visualizations) that visualize, discuss or exemplify cooperation between types of intelligence and/or that visualize at least one type of intelligence. The works can speak to historical views of intelligence or illuminate new views of intelligence(s). Entries can be either new or existing works.
 
 
-      Each entry must be submitted by Aug 31, 2026, and needs to include:
+      Each entry must include:
 
 
       * Title of work
@@ -31,8 +31,6 @@ tabs:
       * Description of the work (300 words max) explaining how the visualization can help people understand intelligences better. If possible, provide details on target user groups and needs served, intelligences visualized, data used, data analysis performed, visualization techniques applied, and main insights gained. Also share information on the impact the work has had on public awareness, social policy, or political action.
 
       * References to relevant publications or online sites and links to related projects or works
-
-      * Submit entries via the following link: <https://forms.gle/7RrhnUrCTSbsfj5E6>
 
   - header: Review Process
     content: >-
@@ -53,7 +51,7 @@ tabs:
 
   - header: Final Submission
     content: >-
-      Authors of winning entries will be contacted by Oct 15, 2026 and invited to submit final materials by Oct 31, 2026. Each final entry consists of:
+      Authors of winning entries will be contacted and invited to submit final materials. Each final entry consists of:
 
 
       * Submit the work as an image file, video file, executable code, or a link to a visualization.
@@ -67,7 +65,7 @@ tabs:
       * Signed copyright and reproduction agreement
 
 
-      The new exhibit iteration is expected to be ready for display in December of 2026.
+      The new exhibit iteration is expected to be ready for display in December of 2027.
 
   - header: Exhibit Advisory Board
     content: >-
@@ -93,20 +91,17 @@ tabs:
 
       * Olga Subirós, Big Bang Data, Olga Subirós Studio
 
-      * Timothy Utter, Clark Library, University of Michigan
-
       * Stephen Uzzo, New York Hall of Science
 
       * Benjamin Wiederkehr, Interactive Things
 
 importantDates:
-  - date: 2026-08-31
+  - date: 2027-04-30
     label: Submissions due
-  - date: 2026-10-15
+  - date: 2027-05-31
     label: Authors notified
-  - date: 2026-10-31
+  - date: 2027-06-30
     label: Authors submit final entries
-  - date: 2026-12-31
+  - datestring: Autumn 2027
     label: Ready for display
-    monthOnly: true
 ---

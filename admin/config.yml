@@ -90,7 +90,8 @@ collections:
             widget: list
             fields:
             - { name: label, label: Label}
-            - { name: date, widget: datetime, label: Date, format: YYYY-MM-DD, timeformat: false }
+            - { name: date, widget: datetime, label: Date, format: YYYY-MM-DD, timeformat: false, required: false }
+            - { name: datestring, widget: string, label: Date (text), required: false, hint: "Shown when no date is set (e.g. Autumn 2027)" }
 
       - label: Hosting
         name: Hosting

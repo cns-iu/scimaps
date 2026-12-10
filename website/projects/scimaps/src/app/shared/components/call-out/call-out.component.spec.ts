@@ -39,6 +39,19 @@ describe('CallOutComponent', () => {
     expect(isPast).toEqual(true);
   });
 
+  it('should display the datestring when no date is given', async () => {
+    const { find } = await shallow.render({
+      bind: { items: [['test', undefined, false, 'Autumn 2027']], title: 'test' },
+    });
+    const date = find('.item-date')?.nativeElement as Element;
+    expect(date?.textContent).toContain('Autumn 2027');
+  });
+
+  it('should return false if no date is given', async () => {
+    const { instance } = await shallow.render();
+    expect(instance.isPastDate(undefined)).toEqual(false);
+  });
+
   it('should return false if given date is in future of the current date', async () => {
     const { instance } = await shallow.render();
     const date = new Date('9999-05-12T23:50:21.817Z');
