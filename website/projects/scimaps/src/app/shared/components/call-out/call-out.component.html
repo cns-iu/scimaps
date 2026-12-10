@@ -4,7 +4,8 @@
     <p class="item-label" [class.strike-through]="isPastDate(item[1])">
       {{ item[0] }}
     </p>
-    <ng-container [ngSwitch]="item[2]">
+    <p *ngIf="!item[1]" class="item-date">{{ item[3] }}</p>
+    <ng-container *ngIf="item[1]" [ngSwitch]="item[2]">
       <p *ngSwitchCase="true" class="item-date">
         {{ item[1] | date: "MMM yyyy" : "+0000" }}
       </p>

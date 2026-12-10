@@ -16,7 +16,7 @@ export class CallForMacroscopesComponent implements OnInit {
   activePageTab = 0;
   showDrawer = false;
   lastIteration?: number;
-  importantDates: Array<[string, Date, boolean]> = [];
+  importantDates: Array<[string, Date | undefined, boolean, string?]> = [];
 
   submitURL = '';
   pdfLink = '';
@@ -51,8 +51,13 @@ export class CallForMacroscopesComponent implements OnInit {
         this.pdfLink = pdfLink;
         this.allowSubmission = allowSubmission;
         this.importantDates = importantDates.map(
-          (item: { label: string; date: Date; monthOnly?: boolean }) => {
-            return [item.label, item.date, item.monthOnly];
+          (item: {
+            label: string;
+            date?: Date;
+            monthOnly?: boolean;
+            datestring?: string;
+          }) => {
+            return [item.label, item.date, item.monthOnly, item.datestring];
           },
         );
       }

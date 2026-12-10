@@ -9,9 +9,9 @@ export class CallOutComponent {
   /** HTML class */
   @HostBinding('class') readonly clsName = 'sci-call-out';
   @Input() title!: string;
-  @Input() items!: Array<[string, Date, boolean]>;
+  @Input() items!: Array<[string, Date | undefined, boolean, string?]>;
 
-  isPastDate(date: Date): boolean {
-    return +date <= Date.now();
+  isPastDate(date?: Date): boolean {
+    return !!date && +date <= Date.now();
   }
 }
